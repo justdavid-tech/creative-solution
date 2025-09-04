@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Studio - Morphing Hero</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white">
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+        <!-- Logo/Brand -->
+        <a href="#" class="flex items-center space-x-2">
+            <svg class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+            </svg>
+            <span class="text-2xl font-bold text-gray-900">SANI</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex space-x-8 items-center">
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 font-medium">Home</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 font-medium">About</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 font-medium">Services</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 font-medium">Portfolio</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors duration-200 font-medium">Contact</a>
+            <a href="#" class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-200 transform hover:scale-105">
+                Get a Quote
+            </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+            <button id="mobile-menu-button" class="text-gray-600 hover:text-blue-600 focus:outline-none focus:text-blue-600">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden animate-fade-in bg-white shadow-md rounded-b-lg py-4">
+        <div class="flex flex-col items-center space-y-4">
+            <a href="#" class="text-gray-800 hover:text-blue-600 transition-colors duration-200 font-medium w-full text-center py-2">Home</a>
+            <a href="#" class="text-gray-800 hover:text-blue-600 transition-colors duration-200 font-medium w-full text-center py-2">About</a>
+            <a href="#" class="text-gray-800 hover:text-blue-600 transition-colors duration-200 font-medium w-full text-center py-2">Services</a>
+            <a href="#" class="text-gray-800 hover:text-blue-600 transition-colors duration-200 font-medium w-full text-center py-2">Portfolio</a>
+            <a href="#" class="text-gray-800 hover:text-blue-600 transition-colors duration-200 font-medium w-full text-center py-2">Contact</a>
+            <a href="#" class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-200 transform hover:scale-105">
+                Get a Quote
+            </a>
+        </div>
+    </div>
+</header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center px-6 py-5">
+    <div class="max-w-7xl mx-auto w-full">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left Content -->
+        <div class="text-center lg:text-left lg:ml-20  space-y-8">
+          <!-- Main Title -->
+          <div class="space-y-2">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-black text-gray-900 leading-tight text-reveal">
+              Creative
+            </h1>
+            <h2 class="text-5xl md:text-6xl lg:text-7xl font-black text-blue-600  from-pink-500 leading-tight text-reveal">
+              Solutions
+            </h2>
+          </div>
+
+          <!-- Description -->
+          <p class="text-lg md:text-xl text-gray-600 max-w-xl mx-auto lg:mx-0 leading-relaxed text-reveal-delayed">
+            We transform ideas into stunning digital experiences. Our creative team brings 
+            your vision to life with innovative design and cutting-edge technology.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start text-reveal-delayed">
+            <button class="btn-primary bg-black text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-900 transition-all duration-300">
+              Start Project
+            </button>
+            <button class="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-xl font-semibold text-lg hover:border-gray-400 hover:bg-gray-50 transition-all duration-300">
+              View Portfolio
+            </button>
+          </div>
+
+          <!-- Stats -->
+          <div class="flex justify-center lg:justify-start gap-8 pt-8 text-reveal-delayed">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-gray-900">150+</div>
+              <div class="text-gray-600 text-sm">Projects</div>
+            </div>
+            <div class="w-px h-12 bg-gray-300"></div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-gray-900">50+</div>
+              <div class="text-gray-600 text-sm">Happy Clients</div>
+            </div>
+            <div class="w-px h-12 bg-gray-300"></div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-gray-900">5+</div>
+              <div class="text-gray-600 text-sm">Years Experience</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side - Morphing Shape -->
+        <div class="flex justify-center lg:justify-end relative">
+          <!-- Decorative elements -->
+          <div class="absolute -top-8 -left-8 w-16 h-16 bg-pink-200 rounded-full opacity-60 float"></div>
+          <div class="absolute -bottom-12 -right-6 w-20 h-20 bg-blue-200 rounded-full opacity-40 float" style="animation-delay: 2s;"></div>
+          <div class="absolute top-1/2 -left-12 w-12 h-12 bg-purple-200 rounded-full opacity-50 float" style="animation-delay: 1s;"></div>
+          
+          <!-- Main Morphing Shape with Image -->
+          <div class="relative">
+            <div class="morphing-shape shadow-2xl">
+              <img 
+                src="/img/analysis.jpeg" 
+                alt="Creative workspace"
+                class="object-cover"
+              />
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

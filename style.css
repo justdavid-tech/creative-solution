@@ -1,0 +1,119 @@
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap');
+    
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Morphing Shape Animation */
+    .morphing-shape {
+      width: 400px;
+      height: 400px;
+      background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+      animation: shapeTransform 8s infinite ease-in-out;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @keyframes shapeTransform {
+      0% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+      }
+      
+      20% {
+        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+      }
+      
+      40% {
+        border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%;
+      }
+      
+      60% {
+        border-radius: 40% 70% 60% 30% / 70% 40% 50% 60%;
+      }
+      
+      80% {
+        border-radius: 80% 20% 20% 80% / 20% 80% 80% 20%;
+      }
+      
+      100% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+      }
+    }
+
+    .morphing-shape img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Floating animation */
+    .float {
+      animation: floating 6s ease-in-out infinite;
+    }
+
+    @keyframes floating {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Text reveal animation */
+    .text-reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: revealText 1s ease-out 0.5s forwards;
+    }
+
+    .text-reveal-delayed {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: revealText 1s ease-out 1s forwards;
+    }
+
+    @keyframes revealText {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Button hover effects */
+    .btn-primary {
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s;
+    }
+
+    .btn-primary:hover::before {
+      left: 100%;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Responsive morphing shape */
+    @media (max-width: 768px) {
+      .morphing-shape {
+        width: 280px;
+        height: 280px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .morphing-shape {
+        width: 240px;
+        height: 240px;
+      }
+    }
